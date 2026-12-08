@@ -4,13 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "llama32-1b-arch"
-version = "0.1.0"
+version = "0.2.0"
 description = "Tokenizer-agnostic Llama 3.2 1B (and Mistral-7B-scale) architecture in pure PyTorch"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
 dependencies = [
     "torch>=2.1",
+    "cryptography>=42",
 ]
 
 [project.optional-dependencies]

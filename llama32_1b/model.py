@@ -18,7 +18,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-from .config import Llama32Config, llama32_1b, mistral_7b
+from .config import Llama32Config, llama32_1b, mistral_7b, tiny
 
 
 # ---------------------------------------------------------------------

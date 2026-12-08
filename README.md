@@ -66,6 +66,10 @@ model = from_preset("llama32_1b")   # or "mistral_7b"
 - **Causal mask** built automatically; optional custom attention mask supported.
 - Educational / research scaffold – not affiliated with Meta.
 
+## Encrypted weights
+
+`llama32_1b.secure` loads AES-GCM-encrypted weights (no pickle). See `docs/SECURE_FORMAT.md` and `docs/INTEGRATION.md`.
+
 ## License
 
 MIT (see LICENSE). Model weights are not included; this is architecture + reference config only.
